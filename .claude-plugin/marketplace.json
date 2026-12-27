@@ -2,36 +2,20 @@
   "name": "me",
   "plugins": [
     {
-      "name": "android-device-lock",
-      "source": "./plugins/android-device-lock"
-    },
-    {
-      "name": "android-emulator-profile",
-      "source": "./plugins/android-emulator-profile"
-    },
-    {
       "name": "client-ui-best-practices",
       "source": "./plugins/client-ui-best-practices"
-    },
-    {
-      "name": "diff-sharing",
-      "source": "./plugins/diff-sharing"
     },
     {
       "name": "general-coding-practices",
       "source": "./plugins/general-coding-practices"
     },
     {
-      "name": "qemu-guests",
-      "source": "./plugins/qemu-guests"
+      "name": "report-sharing",
+      "source": "./plugins/report-sharing"
     },
     {
-      "name": "recyclerview-best-practice",
-      "source": "./plugins/recyclerview-best-practice"
-    },
-    {
-      "name": "test-report-sharing",
-      "source": "./plugins/test-report-sharing"
+      "name": "test-environments",
+      "source": "./plugins/test-environments"
     }
   ],
   "owner": {
