@@ -1,7 +1,7 @@
 {
   "name": "client-ui-best-practices",
-  "version": "0.3.8-20261226183420",
-  "description": "\u901a\u8fc7\u8de8\u5e73\u53f0 Host \u67b6\u6784\u7ba1\u7406\u5ba2\u6237\u7aef UI \u72b6\u6001\u3001\u526f\u4f5c\u7528\u3001\u751f\u547d\u5468\u671f\u548c\u7ebf\u7a0b\u7ea6\u675f\u3002",
+  "version": "0.4.0-20261227120442",
+  "description": "\u7ba1\u7406\u8de8\u5e73\u53f0 UI \u72b6\u6001\u3001\u5f02\u6b65\u884c\u4e3a\u548c\u751f\u547d\u5468\u671f\uff0c\u5904\u7406 Android RecyclerView \u7ed1\u5b9a\u3001\u56de\u6536\u3001\u5206\u9875\u548c\u524d\u63d2\u3002",
   "author": {
     "name": "Local developer"
   },
@@ -10,7 +10,12 @@
     "android",
     "async",
     "client",
+    "diffutil",
+    "kotlin",
+    "listadapter",
     "main-thread",
+    "paging",
+    "recyclerview",
     "sharedflow",
     "stateflow",
     "ui"

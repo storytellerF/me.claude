@@ -26,10 +26,6 @@
       "source": "./plugins/qemu-guests"
     },
     {
-      "name": "recyclerview-best-practice",
-      "source": "./plugins/recyclerview-best-practice"
-    },
-    {
       "name": "test-report-sharing",
       "source": "./plugins/test-report-sharing"
     }
