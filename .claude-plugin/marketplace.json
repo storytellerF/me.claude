@@ -14,10 +14,6 @@
       "source": "./plugins/client-ui-best-practices"
     },
     {
-      "name": "diff-sharing",
-      "source": "./plugins/diff-sharing"
-    },
-    {
       "name": "general-coding-practices",
       "source": "./plugins/general-coding-practices"
     },
@@ -26,12 +22,8 @@
       "source": "./plugins/qemu-guests"
     },
     {
-      "name": "recyclerview-best-practice",
-      "source": "./plugins/recyclerview-best-practice"
-    },
-    {
-      "name": "test-report-sharing",
-      "source": "./plugins/test-report-sharing"
+      "name": "report-sharing",
+      "source": "./plugins/report-sharing"
     }
   ],
   "owner": {
