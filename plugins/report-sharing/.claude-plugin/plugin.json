@@ -1,0 +1,21 @@
+{
+  "name": "report-sharing",
+  "version": "0.1.0-20261227120442",
+  "description": "\u751f\u6210 Git \u5dee\u5f02\u6216\u6d4b\u8bd5\u7ed3\u679c\u62a5\u544a\uff0c\u5728\u672c\u673a\u6d4f\u89c8\u6216\u901a\u8fc7 ngrok \u5206\u4eab\u3002",
+  "author": {
+    "name": "me contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "diff",
+    "difftastic",
+    "git",
+    "ngrok",
+    "report-sharing",
+    "test-results"
+  ],
+  "skills": [
+    "./skills/"
+  ]
+}
